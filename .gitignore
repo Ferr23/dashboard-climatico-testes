@@ -10,3 +10,4 @@ venv/
 .coverage
 htmlcov/
 test-results/
+*.save
